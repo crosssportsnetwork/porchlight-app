@@ -1,5 +1,5 @@
 {
-  "version": 5,
-  "sha256": "e9486e060edd2e8a6d7e22ba96b1c82c5dafba8bbfafee4bcfbec996d12c825c",
-  "notes": "Porchlight has its permanent app ID."
+  "version": 6,
+  "sha256": "697cfc4f3f68885d2408af52a11f275437d045a9842772a7a265dcb4063be71c",
+  "notes": "Invites now include the download page."
 }
