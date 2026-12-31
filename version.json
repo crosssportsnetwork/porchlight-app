@@ -1,5 +1,5 @@
 {
-  "version": 6,
-  "sha256": "697cfc4f3f68885d2408af52a11f275437d045a9842772a7a265dcb4063be71c",
-  "notes": "Invites now include the download page."
+  "version": 7,
+  "sha256": "d0026eac5ce1bf32c141918f539377bfd65c002a7488c14e844abbe0d7bc7333",
+  "notes": "More reliable updates."
 }
