@@ -1,5 +1,5 @@
 {
-  "version": 3,
-  "sha256": "d0db8a65176a3174f0c36600146a9ba3c4eeb0d8b3a4d6bb0edaadb81cd81417",
-  "notes": "Updates now arrive inside the app."
+  "version": 4,
+  "sha256": "525050151effeca5d348a1f9c406e070ef76c38d9639eb8a84fbc5bd54ab6fea",
+  "notes": "Tidier map with large text."
 }
