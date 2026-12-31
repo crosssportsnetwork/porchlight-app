@@ -4,38 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#14191b">
+<meta name="color-scheme" content="light dark">
 <title>GroundAssist Apps</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffc414'/%3E%3Cpath d='M9 16h13M16 9l7 7-7 7' fill='none' stroke='%2314191b' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ffc414'/%3E%3Cpath d='M9 16h13M16 9l7 7-7 7' fill='none' stroke='%2314232b' stroke-width='4'/%3E%3C/svg%3E">
 <style>
-/* Laid out like an airfield: a taxiway centerline leads to each app, marked with taxiway signs. */
 @font-face{font-family:Figtree;src:url(/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 *{box-sizing:border-box;margin:0}
-:root{--y:#ffc414;--ink:#f0f3f2;--soft:#aab5b5;--tar:#1c2325;--edge:#14191b}
-body{min-height:100vh;background:var(--tar);color:var(--ink);font:400 17px/1.5 Figtree,sans-serif}
-main{max-width:780px;margin:auto;padding:0 24px 72px;position:relative}
-main:before{content:"";position:absolute;left:43px;top:0;bottom:0;width:6px;background:var(--y);box-shadow:0 0 0 4px var(--edge)}
-header,article{position:relative;padding-left:76px}
-header{padding-top:84px;padding-bottom:64px}
-h1{font-size:clamp(38px,10vw,66px);font-weight:780;letter-spacing:-.035em;line-height:1}
-header p{margin-top:16px;font-size:19px;color:var(--soft);max-width:26em}
-article{padding-bottom:60px}
-article:last-child{padding-bottom:0}
-.sign{position:absolute;left:-2px;top:0;width:48px;height:48px;display:grid;place-items:center;background:var(--edge);border:3px solid var(--y);color:var(--y);font-size:27px;font-weight:800;border-radius:5px;outline:4px solid var(--tar)}
-h2{font-size:29px;font-weight:720;letter-spacing:-.02em;line-height:48px}
-article p{color:var(--soft);max-width:32em;margin:2px 0 18px}
-.go{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 20px;border-radius:5px;background:var(--y);color:var(--edge);font-weight:750;font-size:18px;text-decoration:none}
-.go svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3.4;transition:transform .2s}
-.go:hover svg{transform:translateX(5px)}
-:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.go svg{transition:none}}
+:root{color-scheme:light dark;--grass:#d3e6ca;--field:#c3dcb9;--pave:#c9d1d5;--run:#7f8d95;--mark:#fff;--y:#f7b500;--water:#a5d3e8;--build:#e9edec;--ink:#14232b;--soft:#3b4e58;--btn:#14232b;--btnt:#fff;--g1:rgba(255,255,255,.8);--g2:rgba(246,250,251,.52);--g3:rgba(255,255,255,.7);--rim:rgba(255,255,255,.8);--hi:rgba(255,255,255,.95);--spot:rgba(255,255,255,.95);--shade:rgba(10,24,32,.24)}
+@media(prefers-color-scheme:dark){:root{--grass:#14252a;--field:#183026;--pave:#2a3a43;--run:#465862;--mark:#a9bac2;--y:#d9a21b;--water:#0c2c3d;--build:#20303a;--ink:#e9f0f2;--soft:#b3c3ca;--btn:#e9f0f2;--btnt:#14232b;--g1:rgba(62,86,100,.66);--g2:rgba(18,31,39,.56);--g3:rgba(34,54,66,.66);--rim:rgba(200,226,236,.22);--hi:rgba(200,230,240,.3);--spot:rgba(210,236,245,.34);--shade:rgba(0,0,0,.45)}}
+body{min-height:100vh;min-height:100dvh;background:var(--grass);color:var(--ink);font:400 17px/1.5 Figtree,sans-serif}
+#field{position:fixed;inset:0;width:100%;height:100%}
+main{position:relative;min-height:100vh;min-height:100dvh;max-width:920px;margin:auto;padding:28px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:120px}
+/* The same bubble glass as the Porchlight app. */
+.glass{position:relative;isolation:isolate;background:linear-gradient(165deg,var(--g1),var(--g2) 46%,var(--g3));-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);border:1px solid var(--rim);box-shadow:inset 0 1.5px 1px var(--hi),inset 0 -10px 18px -10px var(--hi),0 14px 36px var(--shade),0 2px 6px rgba(10,24,32,.1)}
+.bub:before,header:before{content:"";position:absolute;z-index:-1;left:20%;right:34%;top:7%;height:24%;border-radius:50%;background:linear-gradient(var(--spot),transparent)}
+header:before{left:26px;right:45%;height:26%}
+header{align-self:flex-start;border-radius:40px;padding:20px 32px 22px;max-width:100%}
+h1{font-size:clamp(30px,8.4vw,54px);font-weight:760;letter-spacing:-.035em;line-height:1.05}
+header p{margin-top:6px;color:var(--soft);font-size:clamp(16px,4.4vw,19px)}
+.apps{display:grid;gap:14px}
+article{border-radius:32px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center}
+.bub{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;grid-row:1/3;-webkit-backdrop-filter:none;backdrop-filter:none}
+.bub svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bub.home{color:#2b1c00;background:linear-gradient(165deg,#ffd27a,#f2a624 60%,#ffc252);box-shadow:inset 0 1.5px 1px rgba(255,255,255,.8),0 0 26px 4px rgba(242,166,36,.45)}
+.bub.gnd{color:#fff;background:linear-gradient(165deg,#5cb2ba,#1b737a 60%,#2f8f97);box-shadow:inset 0 1.5px 1px rgba(255,255,255,.7),0 6px 18px var(--shade)}
+h2{font-size:23px;font-weight:700;letter-spacing:-.015em;line-height:1.2;align-self:end}
+article p{color:var(--soft);line-height:1.4;align-self:start}
+.go{grid-column:1/3;margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;background:var(--btn);color:var(--btnt);font-weight:680;font-size:17px;text-decoration:none;transition:transform .16s}
+.go:active{transform:scale(.97)}
+:focus-visible{outline:3px solid #1b737a;outline-offset:3px}
+@media(min-width:760px){main{padding:56px 32px}.apps{grid-template-columns:1fr 1fr;gap:20px}article{padding:26px;grid-template-rows:auto 1fr auto}}
+@media(prefers-reduced-motion:reduce){.go{transition:none}}
 </style>
 </head>
 <body>
+<svg id="field" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path fill="var(--field)" d="M0 0h420L0 420zM1200 700v500H760z"/>
+  <path fill="var(--water)" d="M0 930c160-60 240 50 390 90s150 110 170 180H0z"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="var(--pave)" stroke-width="54"><path d="M250 960L950 260M390 1000l-90-90M560 830l-150-150M730 660L560 490M900 490L740 330M410 680L740 350q40-40 0-90l-60-70"/></g>
+    <g stroke="var(--y)" stroke-width="5"><path d="M410 680L740 350q40-40 0-90l-60-70M560 830L410 680M730 660L560 530M900 490L740 340"/></g>
+    <path stroke="var(--run)" stroke-width="92" stroke-linecap="butt" d="M330 1080L1060 350"/>
+    <path stroke="var(--mark)" stroke-width="6" stroke-linecap="butt" stroke-dasharray="44 32" d="M420 990L970 440"/>
+  </g>
+  <g stroke="var(--mark)" stroke-width="7"><path d="M333 1031l34-34M343 1041l34-34M353 1051l34-34M363 1061l34-34M373 1071l34-34M993 371l34-34M1003 381l34-34M1013 391l34-34M1023 401l34-34M1033 411l34-34"/></g>
+  <g fill="var(--build)"><rect x="560" y="80" width="190" height="74" rx="10"/><rect x="470" y="180" width="110" height="60" rx="10"/><rect x="330" y="470" width="80" height="80" rx="10"/><rect x="240" y="560" width="80" height="60" rx="10"/><circle cx="820" cy="150" r="34"/></g>
+  <path fill="var(--ink)" transform="translate(655 435) rotate(225) scale(2.6)" d="M0-13c1.300 0 1.700 1.700 1.700 3.300v3.800L10 0v2.200L1.700 0v4.400l2.200 1.700V8L0 7l-3.900 1V6.100l2.200-1.700V0L-10 2.200V0l8.300-5.900v-3.800C-1.700-11.300-1.300-13 0-13z"/>
+</svg>
 <main>
-  <header><h1>GroundAssist Apps</h1><p>Small apps for pilots, and for family back on the ground.</p></header>
-  <article><span class="sign" aria-hidden="true">G</span><h2>GroundAssist</h2><p>The air traffic control app.</p><a class="go" href="https://groundassist.app">Open GroundAssist <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></article>
-  <article><span class="sign" aria-hidden="true">P</span><h2>Porchlight</h2><p>Private location sharing for one family. You need an invite code to join.</p><a class="go" href="/porchlight/">Get Porchlight <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></article>
+  <header class="glass"><h1>GroundAssist Apps</h1><p>For pilots, and for family on the ground.</p></header>
+  <div class="apps">
+    <article class="glass"><span class="bub gnd glass" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10l2 6H5zM9 10l1 10h4l1-10M12 4V2M8 20h8M10 4l-1 6M14 4l1 6"/></svg></span><h2>GroundAssist</h2><p>The air traffic control app.</p><a class="go" href="https://groundassist.app">Open GroundAssist</a></article>
+    <article class="glass"><span class="bub home glass" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v3M7 5h10l1.500 3h-13zM7.500 8l-1 10h11l-1-10M6 21h12M12 11v4"/></svg></span><h2>Porchlight</h2><p>Private location sharing for one family. You need an invite code.</p><a class="go" href="/porchlight/">Get Porchlight</a></article>
+  </div>
 </main>
 </body>
 </html>
