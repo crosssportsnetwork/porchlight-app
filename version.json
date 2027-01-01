@@ -1,5 +1,11 @@
 {
-  "version": 7,
-  "sha256": "d0026eac5ce1bf32c141918f539377bfd65c002a7488c14e844abbe0d7bc7333",
-  "notes": "More reliable updates."
+  "version": 8,
+  "sha256": "20b174bd3ce67ed4af3d3ae49643ed484c2fbdc37dae929293e45348aee926d8",
+  "notes": "Arrival alerts, and updates that don't need an install.",
+  "screens": {
+    "n": 8,
+    "minShell": 1,
+    "sha256": "d77c4ec0b92a148d84ef50ab666b5828ec408f4a7b41b05356b849c8db2aa267",
+    "sig": "MvLjCw4o3ymueJPTdyhYcJIoLiEEUhWYapQUB8570Yd2bmQQyYO37S2iVlz3hJXVz+RUoM9KMXnGt4gJo9kP/rC+1BNrCSdlIc8Z6BGXor1IVgRn+RDTV7hqgQj1MZoLyrEDu1vyk8iIRY2CajSXelVQ2PofCS66rQInH/y1FePlgRwymEfcwfarE36MwofCMWIFONbDSzDxUBDM1aPu5GhQxyM/vMfuYwMxX4zjxHIxem/2D5NKd6k57VwNwAGX+LuXPCH/6LQWrNas+vfDI65fAakzCkELHqVH/115IBRv8HdDE4/3tr4nDwr0Gai56o60D0NWz3fzWzzDVN0EmI09+EGQDDbqEFWqEtu643mtEU0rJKRQN4bryvwmi7Mq1c8ieKQPyc/ePcfXOXhXcAgNVI0COzm93uUEwUTAN3o8AgCCE0TfUzm/cty9OVTIThZZHfDpf+KT+DgYRMpcuhy+mFNxcBK4ZlD6tggIuhIzQqcpfGRr9T0k8c2sXbL6"
+  }
 }
