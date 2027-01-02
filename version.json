@@ -3,9 +3,9 @@
   "sha256": "20b174bd3ce67ed4af3d3ae49643ed484c2fbdc37dae929293e45348aee926d8",
   "notes": "Arrival alerts, and updates that don't need an install.",
   "screens": {
-    "n": 10,
+    "n": 11,
     "minShell": 1,
-    "sha256": "f7e72bf1d852d4f849097ed233d85abbe9cd7c4f04fbe369a5f35a4a0388f708",
-    "sig": "SeL8FcN/qt1WC08p8ujnzZ0okpUvdYBS/VAxkf5i73uX0J+06ymaD3okTys75sx7UDeRjRGz3JDh+IlbZsCe23Mwodn2AS0PvDNVNLU0sfA6qbdyEE1pFfGB3d+M6Y0yGp10xm1JEtvKHHhJwtaMLoiHdlKfF3sZnPNPh/OOoSvYcUp2uBLI+tccentWW0Wzrgu78+Md9RP5rDO28pG7rpKv7nZgNWaONO+8VenqsE5ZNeF5yKk4/MA7P+kleBPiQ14aek0c2P22PAHjlf1tcEiRxVINaSk3qbly6TsDh+injzy+xK7bXk0VGHkHoolg/2y9blEq+CX4kvqdysTYF2c4s4vKQEAmHVIfWwcM0vt68YdZawC9Dgok9wiZy4FGkGqrCgjEwc+dNNaGN43dnGpon5XZxVXnKXDQrov/R5D3X32h2NG49OVOGje04tTTEfgrTyPpCjzLSTptLCr4nGQn+nFthi4KT9qA+Hw/vrpqUAPb6PjxrWOAZBtaAMzV"
+    "sha256": "5a7e6a124c517d621ae3bfca063b466635008b189838e7a76fd7cdf22706b61a",
+    "sig": "NT8wRvfZnJdzI/KHliuRuq7ntl3da4gsLUYEXV6se/L6cyXomX2n167evjX5CkuZ2FOvcjVe+dYPI3qObFnwWJT1o6eo2V58EeZxG3l29F+choGb/PDS3Q2WlMcqKq+Jg+ZIuyl66pv6bdu9sngwlKdHnUP3RD1wEwPPIOfX4uR80Z7+02fBual117Uqe4T0bnjoKIc2ecVN+zeTuNuFants5qr5sUBN/9ViK66q61pydYCOQEacWoVbC3HE1IDbT/u15cAoSYLRg5TPvm94XHij8EEvjlpFpF2jjYQddpWdzVSH4uMO59mjZYLPcoq+rM4b2tCCLoEity3UTBvFUBI74deiSHAax9gQGxU+TT7RjEy5KlpeDY4E5eD2uFrcgWgh+IjpJw55rnX9XIVlbcy640ebdv2Yy3+Vi4io9xDERk2XhX0akISWx0L0k1xjZYiThwrIpXzkUY2Un83Xh01aAxd9dtLqibTYscEKbsZ+cvLWRbF/n8P9RXUrWdjr"
   }
 }
