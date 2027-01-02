@@ -33,7 +33,7 @@ article p{color:var(--soft);line-height:1.4;align-self:start}
 .go{grid-column:1/3;margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;background:var(--btn);color:var(--btnt);font-weight:680;font-size:17px;text-decoration:none;transition:transform .16s}
 .go:active{transform:scale(.97)}
 :focus-visible{outline:3px solid #1b737a;outline-offset:3px}
-@media(min-width:760px){main{padding:56px 32px}.apps{grid-template-columns:1fr 1fr;gap:20px}article{padding:26px;grid-template-rows:auto 1fr auto}}
+@media(min-width:760px){main{padding:56px 32px}.apps{max-width:520px}article{padding:26px;grid-template-rows:auto 1fr auto}}
 @media(prefers-reduced-motion:reduce){.go{transition:none}}
 </style>
 </head>
@@ -52,10 +52,9 @@ article p{color:var(--soft);line-height:1.4;align-self:start}
   <path fill="var(--ink)" transform="translate(655 435) rotate(225) scale(2.6)" d="M0-13c1.300 0 1.700 1.700 1.700 3.300v3.800L10 0v2.200L1.700 0v4.400l2.200 1.700V8L0 7l-3.900 1V6.100l2.200-1.700V0L-10 2.200V0l8.300-5.900v-3.800C-1.700-11.300-1.300-13 0-13z"/>
 </svg>
 <main>
-  <header class="glass"><h1>GroundAssist Apps</h1><p>For pilots, and for family on the ground.</p></header>
+  <header class="glass"><h1>GroundAssist Apps</h1><p>Tools for flight sim pilots.</p></header>
   <div class="apps">
     <article class="glass"><span class="bub gnd glass" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10l2 6H5zM9 10l1 10h4l1-10M12 4V2M8 20h8M10 4l-1 6M14 4l1 6"/></svg></span><h2>GroundAssist</h2><p>An ATC radio trainer for Microsoft Flight Simulator 2024, at Hector International in Fargo.</p><a class="go" href="https://groundassist.app">Open GroundAssist</a></article>
-    <article class="glass"><span class="bub home glass" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v3M7 5h10l1.500 3h-13zM7.500 8l-1 10h11l-1-10M6 21h12M12 11v4"/></svg></span><h2>Porchlight</h2><p>Private location sharing for one family. You need an invite code.</p><a class="go" href="/porchlight/">Get Porchlight</a></article>
   </div>
 </main>
 </body>
